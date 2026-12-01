@@ -1,0 +1,80 @@
+section {
+  margin-left: 50px;
+  margin-top: 30px;
+  display: flex;
+  gap: 65px;
+}
+.main-continar {
+  display: grid;
+  grid-template-columns: repeat(3, 230px);
+  gap: 15px;
+  row-gap: 25px;
+}
+.main-header {
+}
+.card-img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+.first-logo {
+  width: 20px;
+  height: 20px;
+}
+.card {
+  position: relative;
+}
+.card-img {
+  height: 235px;
+}
+.card-btn {
+  display: flex;
+  justify-self: center;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  padding: 10px 25px;
+  border-radius: 30px;
+  background-color: white;
+  border: 1px solid gray;
+  position: absolute;
+  top: 62%;
+  right: 20%;
+}
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 7px;
+}
+.card-content h3 {
+  margin: 0;
+}
+.card-content p {
+  margin: 0;
+  color: hsl(14, 86%, 42%);
+}
+.card-content span {
+  color: #2a2929;
+}
+/* aside box */
+.aside-box {
+  background-color: white;
+  box-shadow: 1px 1px 10px rgba(128, 128, 128, 0.332);
+  width: 360px;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+.top-white {
+  width: 100%;
+  padding-left: 18px;
+  box-sizing: border-box;
+  color: hsl(14, 86%, 42%);
+}
+.aside-box p {
+  color: #2a2929;
+}
